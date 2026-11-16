@@ -2,7 +2,7 @@ import { useState } from "react";
 //import { Link } from "react-router-dom";
 
 // Change this text whenever you want to update the banner.
-const BANNER_MESSAGE = " Up this week for dares is Jocelyn, Aashika, and Ahbinaav! Go check out the dare form in links to make them do funny challenges.";
+const BANNER_MESSAGE = "MECH IN TRAINING APPLICATIONS EXTENDED TO WEDNESDAY NIGHT!!!!";
 
 // Change the version when you want everyone to see a new announcement.
 const BANNER_VERSION = "fall-w4_1";

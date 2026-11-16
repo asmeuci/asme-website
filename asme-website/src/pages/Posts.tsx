@@ -3,16 +3,22 @@ import Section from "../components/Section";
 import { Reveal } from "../components/Reveal";
 
 const postLinks = [
-  "https://www.instagram.com/p/DfdKt0mBC6s/",
+
+  "https://www.instagram.com/p/Dfyfvh-KAge/",
   "https://www.instagram.com/p/DfV_eyZKHmA/",
-  "https://www.instagram.com/p/DfgAsgMK4r8/",
-  "https://www.instagram.com/p/DfgNXqZGHDZ/",
-  "https://www.instagram.com/p/DfObTsTlPoy/",
-  "https://www.instagram.com/p/DfOiL6RqDsJ/",
+  "https://www.instagram.com/p/Dfu7cQZKsuR/",
+  "https://www.instagram.com/p/DfwHLS0G75Y/",
+  "https://www.instagram.com/p/Dfyx0OcKJ_I/",
+  "https://www.instagram.com/p/DfdKt0mBC6s/",
 ];
 
 const linksPost = [
   
+    {
+    name: "Network2026",
+    image: "LI_posts/network.jpg",
+    link: "https://lnkd.in/p/gpFYYEpH",
+  },
     {
     name: "FallIntro",
     image: "LI_posts/aif.jpg",

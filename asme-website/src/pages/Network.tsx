@@ -19,18 +19,18 @@ function Network() {
                 <div className="mt-auto border-t-[0.5px] border-zinc-700 pt-4" />
                 <div className= "relative grid grid-cols-1 items-center md:grid-cols-2">
                     <h1 className = "font-helvetica font-bold p-5 text-lg md:text-2xl">
-                        Network With ASME is a banquet style networking event where many company representatives are invited to talk and connect with students to give them insights about college, internship and job searching, as well as their experiences in the workforce! Be on the lookout for RSVPS, as they will open soon. Here is a list of companies for 2026.
+                        Network With ASME is a banquet style networking event where many company representatives are invited to talk and connect with students to give them insights about college, internship and job searching, as well as their experiences in the workforce! Here were the companies that attended in Fall 2026.
                     </h1>
                     <img
-                        src= "Quarterly/Network2.webp"
+                        src= "LI_posts/network.jpg"
                         alt= "Attendee Group Photo"
                         className=" w-full h-full object-cover transition-transform rounded-lg">
                     </img>
                 </div>
                 <div className="grid mt-5 items-center grid-cols-1 md:grid-cols-3">
                     <img
-                        src= "Quarterly/Network1.webp"
-                        alt= "Former Dean Magnus Egersdedt talks to attendees"
+                        src= "Quarterly/Network4.jpg"
+                        alt= "Keynote Speaker Alex Parker speaks to the crowd"
                         className=" w-full h-full mt-5 object-cover transition-transform rounded-lg">
                     </img>
                     <div>
@@ -51,14 +51,14 @@ function Network() {
                             <li>Northrop Grumman</li>
                             <li>Parker Aerospace</li>
                             <li>RTX</li>
-                            <li>Safran</li>
+                            <li>Safran</li> 
                             <li>Vast Aerospace</li>
                         </ul>
                     </div>
                     <img
-                        src= "Quarterly/Network3.webp"
+                        src= "Quarterly/Network5.jpg"
                         alt= "Company Representatives talk to students"
-                        className=" w-full h-full mt-5 object-cover transition-transform rounded-lg">
+                        className=" w-full mt-5 object-cover transition-transform rounded-lg">
                     </img>
                 </div>
             </Section>
