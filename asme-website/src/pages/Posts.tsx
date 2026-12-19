@@ -2,14 +2,13 @@ import Layout from "../components/Layout";
 import Section from "../components/Section";
 import { Reveal } from "../components/Reveal";
 
-const postLinks = [
-
+const postLinks = [,
+  "https://www.instagram.com/p/Dg6dlA9FA3F/",  
+  "https://www.instagram.com/p/Dgvzm5hILVc/",
+  "https://www.instagram.com/p/DgTyh1WqSWx/",
+  "https://www.instagram.com/p/DgQrfM0Td5c/",
   "https://www.instagram.com/p/Dfyfvh-KAge/",
-  "https://www.instagram.com/p/DfV_eyZKHmA/",
-  "https://www.instagram.com/p/Dfu7cQZKsuR/",
-  "https://www.instagram.com/p/DfwHLS0G75Y/",
-  "https://www.instagram.com/p/Dfyx0OcKJ_I/",
-  "https://www.instagram.com/p/DfdKt0mBC6s/",
+  "https://www.instagram.com/p/DgEeXv6K64s/",
 ];
 
 const linksPost = [

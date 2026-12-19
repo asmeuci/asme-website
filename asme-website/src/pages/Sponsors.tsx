@@ -24,6 +24,13 @@ const companies =[
     desc2:"",
     website: "https://www.rtx.com",
   },
+  {
+    name: "Northrop",
+    image: "sponsors/northrop.png",
+    desc1:"",
+    desc2:"",
+    website: "https://www.northropgrumman.com",
+  },
   
  
 ]

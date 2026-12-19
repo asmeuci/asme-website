@@ -26,14 +26,15 @@ function Links(){
 
                     <div className="mt-auto pt-4 border-t-[0.5px] border-zinc-700 mb-8"></div>
                     <div className="flex flex-col space-y-5"> 
+                        {/*
                         <Reveal width="100%">
                             <LinkCard 
-                                title="Mech-In-Training Application" 
-                                href="https://docs.google.com/forms/d/e/1FAIpQLScV4I_DBBFUW_Yg2DtLi_bKLoB_3MZDHqh4SmeAGNFQ-fNYdQ/viewform" 
-                                description="Want to become more involved with ASME? Join the board as an intern to assist committees with different tasks! You are able to learn applicable professional skills while also having fun with the board. Application closes Nov 15 at 11:59PM!!"
+                                title="Peterworks Application" 
+                                href="https://docs.google.com/forms/d/e/1FAIpQLSeyP4CJOaNt8g6MhwqyT52KFeGbIeReKHpthkfUbWiKCdrx_g/viewform" 
+                                description="If you are interested in getting Solidworks experience and building a quadcopter drone, join Peterworks this Winter/Spring!"
                             />
                         </Reveal>
-
+*/}
                     </div>
 
                 </Section>

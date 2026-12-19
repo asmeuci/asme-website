@@ -2,10 +2,10 @@ import { useState } from "react";
 //import { Link } from "react-router-dom";
 
 // Change this text whenever you want to update the banner.
-const BANNER_MESSAGE = "MECH IN TRAINING APPLICATIONS EXTENDED TO WEDNESDAY NIGHT!!!!";
+const BANNER_MESSAGE = "See you all again in winter quarter! Have a happy holidays!";
 
 // Change the version when you want everyone to see a new announcement.
-const BANNER_VERSION = "fall-w4_1";
+const BANNER_VERSION = "winter_w_-1";
 const DISMISSED_KEY = `asme-info-banner-dismissed-${BANNER_VERSION}`;
 
 function InfoBanner() {
